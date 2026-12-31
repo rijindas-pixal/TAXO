@@ -1,0 +1,6 @@
+{
+  "name": "Prime Tax & Book Keeping Solutions",
+  "description": "Houston-based tax preparation and bookkeeping services for individuals, self-employed professionals, and small businesses, led by Manoj John.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
