@@ -462,7 +462,6 @@ export function ContactPage({ initialTopic, focusFormSignal }: ContactPageProps)
                           }}
                           aria-invalid={Boolean(errors.phone)}
                           aria-describedby={errors.phone ? 'contact-phone-error' : undefined}
-                          placeholder="(281) 555-0199"
                           className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors tabular-nums ${errors.phone ? 'border-crimson-600' : 'border-slate-300'
                             }`}
                         />
