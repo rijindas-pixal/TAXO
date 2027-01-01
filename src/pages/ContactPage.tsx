@@ -499,7 +499,6 @@ export function ContactPage({ initialTopic, focusFormSignal }: ContactPageProps)
                           }}
                           aria-invalid={Boolean(errors.email)}
                           aria-describedby={errors.email ? 'contact-email-error' : undefined}
-                          placeholder="you@example.com"
                           className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors ${errors.email ? 'border-crimson-600' : 'border-slate-300'
                             }`}
                         />
