@@ -428,9 +428,8 @@ export function ContactPage({ initialTopic, focusFormSignal }: ContactPageProps)
                           aria-invalid={Boolean(errors.name)}
                           aria-describedby={errors.name ? 'contact-name-error' : undefined}
                           placeholder="Your name"
-                          className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors ${
-                            errors.name ? 'border-crimson-600' : 'border-slate-300'
-                          }`}
+                          className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors ${errors.name ? 'border-crimson-600' : 'border-slate-300'
+                            }`}
                         />
                         {errors.name && (
                           <p
@@ -464,9 +463,8 @@ export function ContactPage({ initialTopic, focusFormSignal }: ContactPageProps)
                           aria-invalid={Boolean(errors.phone)}
                           aria-describedby={errors.phone ? 'contact-phone-error' : undefined}
                           placeholder="(281) 555-0199"
-                          className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors tabular-nums ${
-                            errors.phone ? 'border-crimson-600' : 'border-slate-300'
-                          }`}
+                          className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors tabular-nums ${errors.phone ? 'border-crimson-600' : 'border-slate-300'
+                            }`}
                         />
                         {errors.phone && (
                           <p
@@ -502,9 +500,8 @@ export function ContactPage({ initialTopic, focusFormSignal }: ContactPageProps)
                           aria-invalid={Boolean(errors.email)}
                           aria-describedby={errors.email ? 'contact-email-error' : undefined}
                           placeholder="you@example.com"
-                          className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors ${
-                            errors.email ? 'border-crimson-600' : 'border-slate-300'
-                          }`}
+                          className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors ${errors.email ? 'border-crimson-600' : 'border-slate-300'
+                            }`}
                         />
                         {errors.email && (
                           <p
@@ -561,9 +558,8 @@ export function ContactPage({ initialTopic, focusFormSignal }: ContactPageProps)
                         aria-invalid={Boolean(errors.message)}
                         aria-describedby={errors.message ? 'contact-message-error' : undefined}
                         placeholder="Briefly tell us what service you are looking for or your preferred time for a call. Please omit SSNs or sensitive document details."
-                        className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors resize-y ${
-                          errors.message ? 'border-crimson-600' : 'border-slate-300'
-                        }`}
+                        className={`w-full px-3.5 py-2.5 text-sm sm:text-base text-slate-900 bg-white rounded-md border focus:outline-none focus:ring-2 focus:ring-navy-900/20 focus:border-navy-900 transition-colors resize-y ${errors.message ? 'border-crimson-600' : 'border-slate-300'
+                          }`}
                       />
                       {errors.message && (
                         <p
